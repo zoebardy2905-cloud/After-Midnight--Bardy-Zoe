@@ -1,0 +1,49 @@
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; text-align: center; line-height: 1.6; color: #f5eaff;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background: radial-gradient(circle at top, #4a0d6b, #0a0010 55%) #0a0010;
+}
+header, section, footer { max-width: 900px; margin: auto; padding: 40px 16px; }
+h1 {
+  font: italic clamp(2.5rem, 10vw, 5rem)/1.1 Georgia, serif; margin: 0;
+  color: #ff3b6b; text-shadow: 0 0 25px #ff0055;
+}
+a { color: #ff9fd0; margin: 0 8px; }
+
+.grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.case { border: 1px solid #a64dff; border-radius: 8px; padding: 14px; background: #1a0830; }
+
+/* La roue */
+#roue {
+  position: relative; width: min(80vw, 420px); aspect-ratio: 1; margin: 40px auto;
+  border-radius: 50%; border: 2px solid #a64dff; box-shadow: 0 0 40px #7a1fd1;
+  animation: tourne 30s linear infinite paused;
+}
+#roue button {
+  position: absolute; box-sizing: border-box; padding: 4px;
+  width: 84px; height: 84px; border-radius: 50%; cursor: pointer;
+  border: 2px solid #ff3b6b; background: #12001f; color: white; font-size: .8rem;
+  animation: tourne 30s linear infinite reverse paused; /* garde le texte droit */
+}
+#roue:hover, #roue:hover button { animation-play-state: running; }
+@keyframes tourne { to { rotate: 360deg; } }
+
+#fiche { background: #1a0830; border-radius: 12px; padding: 20px; margin-top: 60px; }
+iframe { width: 100%; border: 0; border-radius: 12px; }
+.photo { width: 220px; height: 220px; object-fit: cover; border-radius: 50%; border: 3px solid #ff3b6b; }
+
+#recherche { width: min(100%, 400px); padding: 12px; margin-bottom: 20px; border-radius: 30px; border: 2px solid #a64dff; }
+button.case { color: inherit; font: inherit; cursor: pointer; }
+.case[hidden] { display: none; }
+.rond { display: block; width: 110px; height: 110px; margin: 0 auto 8px; border-radius: 50%; background: #3a1260 center / cover; }
+.photo-fond { background-size: cover; background-position: center 20%; text-shadow: 0 1px 4px #000; }
+.grande { min-height: 190px; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
+audio { max-width: 100%; }
+
+#barre { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 10px; background: #2a0a45; }
+#barre button { background: none; color: #f5eaff; border: 1px solid #a64dff; border-radius: 20px; padding: 6px 14px; cursor: pointer; }
+#barre button:hover, #barre button.actif { background: #7a1fd1; }
+section { padding-top: 60px; scroll-margin-top: 80px; }
+@media (max-width: 600px) { #barre { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; } #barre button { flex-shrink: 0; } }
+.titre-genre { background: #2a0a45; border-radius: 30px; padding: 10px; margin: 50px 0 20px; }

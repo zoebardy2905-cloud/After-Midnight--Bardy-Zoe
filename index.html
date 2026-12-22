@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>After Midnight, la musique du moment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="barre" role="navigation" aria-label="Catégories"></div>
+  <header>
+    <h1>After Midnight</h1>
+    <p>Les sorties du moment et les histoires derrière la musique.</p>
+    <nav><a href="#sorties">Sorties</a><a href="#phares">Titres phares</a><a href="#artistes">Artistes</a><a href="#tous">Recherche</a></nav>
+  </header>
+
+  <section id="sorties">
+    <h2>Sorties de décembre 2026</h2>
+    <div class="grille" id="listeSorties"></div>
+  </section>
+
+  <section id="phares">
+    <h2>Les titres phares du moment</h2>
+    <div class="grille">
+      <div class="case"><h3>Where Is My Husband!</h3><p><em>RAYE</em></p><p>Un titre plein d'humour sur la recherche d'un mari. Son album This Music May Contain Hope (2026) tourne autour de l'espoir et de la guérison.</p>
+      <a href="https://open.spotify.com/search/Where%20Is%20My%20Husband%21%20RAYE" target="_blank">Spotify</a>
+      <a href="https://www.youtube.com/results?search_query=Where%20Is%20My%20Husband%21%20RAYE" target="_blank">YouTube</a></div>
+      <div class="case"><h3>Drop Dead</h3><p><em>Olivia Rodrigo</em></p><p>Extrait de son album de 2026, inspiré par sa relation avec Louis Partridge et par Londres.</p>
+      <a href="https://open.spotify.com/search/Drop%20Dead%20Olivia%20Rodrigo" target="_blank">Spotify</a>
+      <a href="https://www.youtube.com/results?search_query=Drop%20Dead%20Olivia%20Rodrigo" target="_blank">YouTube</a></div>
+      <div class="case"><h3>melodrama</h3><p><em>disiz et Theodora</em></p><p>Le titre le plus écouté en France sur Spotify en 2026.</p>
+      <a href="https://open.spotify.com/search/melodrama%20disiz%20et%20Theodora" target="_blank">Spotify</a>
+      <a href="https://www.youtube.com/results?search_query=melodrama%20disiz%20et%20Theodora" target="_blank">YouTube</a></div>
+      <div class="case"><h3>End of Beginning</h3><p><em>Djo</em></p><p>Sorti en 2022, il a connu une seconde vie et mené le classement mondial de Spotify en 2026.</p>
+      <a href="https://open.spotify.com/search/End%20of%20Beginning%20Djo" target="_blank">Spotify</a>
+      <a href="https://www.youtube.com/results?search_query=End%20of%20Beginning%20Djo" target="_blank">YouTube</a></div>
+    </div>
+  </section>
+
+  <section id="artistes">
+    <h2>La roue des artistes</h2>
+    <p>Pose ta souris sur la roue pour la faire tourner, puis clique sur un nom.</p>
+    <div id="roue"></div>
+    <article id="fiche" aria-live="polite"></article>
+  </section>
+
+  <section id="tous">
+    <h2>Tous les artistes</h2>
+    <input id="recherche" type="search" placeholder="Un artiste ou un genre…" aria-label="Rechercher">
+    <p id="vide" hidden>Aucun artiste trouvé.</p>
+    <div id="catalogue"></div>
+  </section>
+
+  <footer>Site réalisé par Bardy Zoe. Sélection arrêtée au 22 décembre 2026.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
